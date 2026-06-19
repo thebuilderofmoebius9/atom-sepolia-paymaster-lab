@@ -1,0 +1,13 @@
+{
+  "name": "atom-sepolia-paymaster-lab",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "check:pool": "node scripts/check-pool.mjs",
+    "start": "npm run check:pool"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
